@@ -1,8 +1,12 @@
 > **Retired.** Excalibur (xcb) routed coding tasks across Codex and Claude
 > Code subscriptions. Source and releases are preserved for reference.
 >
+> Active development continues in [Vapor](https://vapor.town/harness)
+> ([vaportown/vapor](https://github.com/vaportown/vapor)), which supersedes
+> Excalibur (xcb) for coding-agent orchestration and subscription routing.
+>
 > The project was retired on 2 November 2026 and is no longer maintained.
-> Its websites have been taken offline; [the last release](https://github.com/hraness/xcb/releases/latest)
+> Its websites have been taken offline; [the last release](https://github.com/vaportown/xcb/releases/latest)
 > remains available here. The setup instructions below are historical;
 > commands that download from the retired websites no longer work.
 
